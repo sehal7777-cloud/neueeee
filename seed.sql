@@ -1,0 +1,4 @@
+-- Optional local seed only. Create test users through Supabase Auth first.
+-- Replace the UUIDs with real auth.users IDs before running.
+-- insert into public.neighborhoods (name, city, postal_code, description, created_by)
+-- values ('Beispiel-Nachbarschaft', 'Bremen', '28195', 'Lokale Community zum Testen', '00000000-0000-0000-0000-000000000000');
